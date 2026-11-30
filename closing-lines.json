@@ -1515,25 +1515,25 @@
     },
     "401873094": {
       "away": "Carolina Panthers",
-      "away_fair_probability": 0.395257,
-      "away_ml": 143,
-      "captured_at": "2026-11-29T21:30:16.871258+00:00",
+      "away_fair_probability": 0.375249,
+      "away_ml": 156,
+      "captured_at": "2026-11-30T07:35:16.641611+00:00",
       "date": "2026-11-30",
       "event_id": "401873094",
-      "favorite_probability": 0.604743,
+      "favorite_probability": 0.624751,
       "home": "Tampa Bay Buccaneers",
-      "home_fair_probability": 0.604743,
-      "home_ml": -170,
+      "home_fair_probability": 0.624751,
+      "home_ml": -186,
       "kickoff_utc": "2026-12-01T01:15:00+00:00",
       "line_status": "latest_verified_pregame",
-      "odds_timestamp": "2026-11-29T21:30:16.871258+00:00",
+      "odds_timestamp": "2026-11-30T07:35:16.641611+00:00",
       "pregame_favorite": "Tampa Bay Buccaneers",
       "snapshots": {
         "latest_pregame": {
-          "away_ml": 143,
-          "captured_at": "2026-11-29T21:30:16.871258+00:00",
-          "home_ml": -170,
-          "minutes_before_kickoff": 1664.72,
+          "away_ml": 156,
+          "captured_at": "2026-11-30T07:35:16.641611+00:00",
+          "home_ml": -186,
+          "minutes_before_kickoff": 1059.72,
           "source": "ESPN Core DraftKings current",
           "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873094/competitions/401873094/odds?lang=en&region=us&limit=100"
         }
@@ -1573,7 +1573,7 @@
       "away": "Kansas City Chiefs",
       "away_fair_probability": 0.522032,
       "away_ml": -119,
-      "captured_at": "2026-11-29T21:30:16.894436+00:00",
+      "captured_at": "2026-11-30T07:35:16.693834+00:00",
       "date": "2026-12-03",
       "event_id": "401873096",
       "favorite_probability": 0.522032,
@@ -1582,14 +1582,14 @@
       "home_ml": 101,
       "kickoff_utc": "2026-12-04T01:15:00+00:00",
       "line_status": "latest_verified_pregame",
-      "odds_timestamp": "2026-11-29T21:30:16.894436+00:00",
+      "odds_timestamp": "2026-11-30T07:35:16.693834+00:00",
       "pregame_favorite": "Kansas City Chiefs",
       "snapshots": {
         "latest_pregame": {
           "away_ml": -119,
-          "captured_at": "2026-11-29T21:30:16.894436+00:00",
+          "captured_at": "2026-11-30T07:35:16.693834+00:00",
           "home_ml": 101,
-          "minutes_before_kickoff": 5984.72,
+          "minutes_before_kickoff": 5379.72,
           "source": "ESPN Core DraftKings current",
           "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873096/competitions/401873096/odds?lang=en&region=us&limit=100"
         }
@@ -1599,30 +1599,30 @@
     },
     "401873097": {
       "away": "Cincinnati Bengals",
-      "away_fair_probability": 0.693754,
-      "away_ml": -259,
-      "captured_at": "2026-11-29T13:45:46.204623+00:00",
+      "away_fair_probability": 0.76437,
+      "away_ml": -388,
+      "captured_at": "2026-11-30T07:35:16.828719+00:00",
       "date": "2026-12-06",
       "event_id": "401873097",
-      "favorite_probability": 0.693754,
+      "favorite_probability": 0.76437,
       "home": "Cleveland Browns",
-      "home_fair_probability": 0.306246,
-      "home_ml": 214,
+      "home_fair_probability": 0.23563,
+      "home_ml": 308,
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "line_status": "latest_verified_pregame",
-      "odds_timestamp": "2026-11-29T13:45:46.204623+00:00",
+      "odds_timestamp": "2026-11-30T07:35:16.828719+00:00",
       "pregame_favorite": "Cincinnati Bengals",
       "snapshots": {
         "latest_pregame": {
-          "away_ml": -259,
-          "captured_at": "2026-11-29T13:45:46.204623+00:00",
-          "home_ml": 214,
-          "minutes_before_kickoff": 10334.23,
-          "source": "ESPN Core Draft Kings current",
+          "away_ml": -388,
+          "captured_at": "2026-11-30T07:35:16.828719+00:00",
+          "home_ml": 308,
+          "minutes_before_kickoff": 9264.72,
+          "source": "ESPN Core DraftKings current",
           "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873097/competitions/401873097/odds?lang=en&region=us&limit=100"
         }
       },
-      "source": "ESPN Core Draft Kings current pregame snapshot (not confirmed close)",
+      "source": "ESPN Core DraftKings current pregame snapshot (not confirmed close)",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873097/competitions/401873097/odds?lang=en&region=us&limit=100"
     },
     "401873098": {
@@ -1904,7 +1904,35 @@
       },
       "source": "ESPN Core DraftKings current pregame snapshot (not confirmed close)",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873107/competitions/401873107/odds?lang=en&region=us&limit=100"
+    },
+    "401873108": {
+      "away": "Dallas Cowboys",
+      "away_fair_probability": 0.283672,
+      "away_ml": 239,
+      "captured_at": "2026-11-30T07:35:16.902439+00:00",
+      "date": "2026-12-07",
+      "event_id": "401873108",
+      "favorite_probability": 0.716328,
+      "home": "Seattle Seahawks",
+      "home_fair_probability": 0.716328,
+      "home_ml": -292,
+      "kickoff_utc": "2026-12-08T01:15:00+00:00",
+      "line_status": "latest_verified_pregame",
+      "odds_timestamp": "2026-11-30T07:35:16.902439+00:00",
+      "pregame_favorite": "Seattle Seahawks",
+      "snapshots": {
+        "latest_pregame": {
+          "away_ml": 239,
+          "captured_at": "2026-11-30T07:35:16.902439+00:00",
+          "home_ml": -292,
+          "minutes_before_kickoff": 11139.72,
+          "source": "ESPN Core DraftKings current",
+          "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873108/competitions/401873108/odds?lang=en&region=us&limit=100"
+        }
+      },
+      "source": "ESPN Core DraftKings current pregame snapshot (not confirmed close)",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873108/competitions/401873108/odds?lang=en&region=us&limit=100"
     }
   },
-  "updated_at": "2026-11-30T02:56:40.299717+00:00"
+  "updated_at": "2026-11-30T07:35:15.943692+00:00"
 }
