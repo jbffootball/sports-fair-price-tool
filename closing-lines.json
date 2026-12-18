@@ -2383,25 +2383,25 @@
     },
     "401873125": {
       "away": "Seattle Seahawks",
-      "away_fair_probability": 0.832627,
-      "away_ml": -650,
-      "captured_at": "2026-12-18T08:45:03.895482+00:00",
+      "away_fair_probability": 0.843093,
+      "away_ml": -710,
+      "captured_at": "2026-12-18T15:22:47.638539+00:00",
       "date": "2026-12-19",
       "event_id": "401873125",
-      "favorite_probability": 0.832627,
+      "favorite_probability": 0.843093,
       "home": "Philadelphia Eagles",
-      "home_fair_probability": 0.167373,
-      "home_ml": 474,
+      "home_fair_probability": 0.156907,
+      "home_ml": 513,
       "kickoff_utc": "2026-12-19T22:00:00+00:00",
       "line_status": "latest_verified_pregame",
-      "odds_timestamp": "2026-12-18T08:45:03.895482+00:00",
+      "odds_timestamp": "2026-12-18T15:22:47.638539+00:00",
       "pregame_favorite": "Seattle Seahawks",
       "snapshots": {
         "latest_pregame": {
-          "away_ml": -650,
-          "captured_at": "2026-12-18T08:45:03.895482+00:00",
-          "home_ml": 474,
-          "minutes_before_kickoff": 2234.94,
+          "away_ml": -710,
+          "captured_at": "2026-12-18T15:22:47.638539+00:00",
+          "home_ml": 513,
+          "minutes_before_kickoff": 1837.21,
           "source": "ESPN Core DraftKings current",
           "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873125/competitions/401873125/odds?lang=en&region=us&limit=100"
         }
@@ -2413,7 +2413,7 @@
       "away": "Chicago Bears",
       "away_fair_probability": 0.408805,
       "away_ml": 135,
-      "captured_at": "2026-12-18T08:45:03.943837+00:00",
+      "captured_at": "2026-12-18T15:22:47.765702+00:00",
       "date": "2026-12-19",
       "event_id": "401873126",
       "favorite_probability": 0.591195,
@@ -2422,14 +2422,14 @@
       "home_ml": -160,
       "kickoff_utc": "2026-12-20T01:20:00+00:00",
       "line_status": "latest_verified_pregame",
-      "odds_timestamp": "2026-12-18T08:45:03.943837+00:00",
+      "odds_timestamp": "2026-12-18T15:22:47.765702+00:00",
       "pregame_favorite": "Buffalo Bills",
       "snapshots": {
         "latest_pregame": {
           "away_ml": 135,
-          "captured_at": "2026-12-18T08:45:03.943837+00:00",
+          "captured_at": "2026-12-18T15:22:47.765702+00:00",
           "home_ml": -160,
-          "minutes_before_kickoff": 2434.93,
+          "minutes_before_kickoff": 2037.2,
           "source": "ESPN Core DraftKings current",
           "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873126/competitions/401873126/odds?lang=en&region=us&limit=100"
         }
@@ -2439,25 +2439,25 @@
     },
     "401873127": {
       "away": "Atlanta Falcons",
-      "away_fair_probability": 0.312954,
-      "away_ml": 207,
-      "captured_at": "2026-12-18T08:45:04.258144+00:00",
+      "away_fair_probability": 0.312255,
+      "away_ml": 208,
+      "captured_at": "2026-12-18T15:22:48.063492+00:00",
       "date": "2026-12-20",
       "event_id": "401873127",
-      "favorite_probability": 0.687046,
+      "favorite_probability": 0.687745,
       "home": "Washington Commanders",
-      "home_fair_probability": 0.687046,
+      "home_fair_probability": 0.687745,
       "home_ml": -251,
       "kickoff_utc": "2026-12-20T18:00:00+00:00",
       "line_status": "latest_verified_pregame",
-      "odds_timestamp": "2026-12-18T08:45:04.258144+00:00",
+      "odds_timestamp": "2026-12-18T15:22:48.063492+00:00",
       "pregame_favorite": "Washington Commanders",
       "snapshots": {
         "latest_pregame": {
-          "away_ml": 207,
-          "captured_at": "2026-12-18T08:45:04.258144+00:00",
+          "away_ml": 208,
+          "captured_at": "2026-12-18T15:22:48.063492+00:00",
           "home_ml": -251,
-          "minutes_before_kickoff": 3434.93,
+          "minutes_before_kickoff": 3037.2,
           "source": "ESPN Core DraftKings current",
           "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873127/competitions/401873127/odds?lang=en&region=us&limit=100"
         }
@@ -2469,7 +2469,7 @@
       "away": "Baltimore Ravens",
       "away_fair_probability": 0.44472,
       "away_ml": 116,
-      "captured_at": "2026-12-18T08:45:04.165252+00:00",
+      "captured_at": "2026-12-18T15:22:47.963685+00:00",
       "date": "2026-12-20",
       "event_id": "401873128",
       "favorite_probability": 0.55528,
@@ -2478,14 +2478,14 @@
       "home_ml": -137,
       "kickoff_utc": "2026-12-20T18:00:00+00:00",
       "line_status": "latest_verified_pregame",
-      "odds_timestamp": "2026-12-18T08:45:04.165252+00:00",
+      "odds_timestamp": "2026-12-18T15:22:47.963685+00:00",
       "pregame_favorite": "Pittsburgh Steelers",
       "snapshots": {
         "latest_pregame": {
           "away_ml": 116,
-          "captured_at": "2026-12-18T08:45:04.165252+00:00",
+          "captured_at": "2026-12-18T15:22:47.963685+00:00",
           "home_ml": -137,
-          "minutes_before_kickoff": 3434.93,
+          "minutes_before_kickoff": 3037.2,
           "source": "ESPN Core DraftKings current",
           "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873128/competitions/401873128/odds?lang=en&region=us&limit=100"
         }
@@ -2497,7 +2497,7 @@
       "away": "Cincinnati Bengals",
       "away_fair_probability": 0.627875,
       "away_ml": -189,
-      "captured_at": "2026-12-18T08:45:04.294649+00:00",
+      "captured_at": "2026-12-18T15:22:48.098148+00:00",
       "date": "2026-12-20",
       "event_id": "401873129",
       "favorite_probability": 0.627875,
@@ -2506,14 +2506,14 @@
       "home_ml": 158,
       "kickoff_utc": "2026-12-20T18:00:00+00:00",
       "line_status": "latest_verified_pregame",
-      "odds_timestamp": "2026-12-18T08:45:04.294649+00:00",
+      "odds_timestamp": "2026-12-18T15:22:48.098148+00:00",
       "pregame_favorite": "Cincinnati Bengals",
       "snapshots": {
         "latest_pregame": {
           "away_ml": -189,
-          "captured_at": "2026-12-18T08:45:04.294649+00:00",
+          "captured_at": "2026-12-18T15:22:48.098148+00:00",
           "home_ml": 158,
-          "minutes_before_kickoff": 3434.93,
+          "minutes_before_kickoff": 3037.2,
           "source": "ESPN Core DraftKings current",
           "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873129/competitions/401873129/odds?lang=en&region=us&limit=100"
         }
@@ -2523,25 +2523,25 @@
     },
     "401873130": {
       "away": "Cleveland Browns",
-      "away_fair_probability": 0.42101,
+      "away_fair_probability": 0.42165,
       "away_ml": 128,
-      "captured_at": "2026-12-18T08:45:04.120167+00:00",
+      "captured_at": "2026-12-18T15:22:47.910839+00:00",
       "date": "2026-12-20",
       "event_id": "401873130",
-      "favorite_probability": 0.57899,
+      "favorite_probability": 0.57835,
       "home": "New York Giants",
-      "home_fair_probability": 0.57899,
-      "home_ml": -152,
+      "home_fair_probability": 0.57835,
+      "home_ml": -151,
       "kickoff_utc": "2026-12-20T18:00:00+00:00",
       "line_status": "latest_verified_pregame",
-      "odds_timestamp": "2026-12-18T08:45:04.120167+00:00",
+      "odds_timestamp": "2026-12-18T15:22:47.910839+00:00",
       "pregame_favorite": "New York Giants",
       "snapshots": {
         "latest_pregame": {
           "away_ml": 128,
-          "captured_at": "2026-12-18T08:45:04.120167+00:00",
-          "home_ml": -152,
-          "minutes_before_kickoff": 3434.93,
+          "captured_at": "2026-12-18T15:22:47.910839+00:00",
+          "home_ml": -151,
+          "minutes_before_kickoff": 3037.2,
           "source": "ESPN Core DraftKings current",
           "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873130/competitions/401873130/odds?lang=en&region=us&limit=100"
         }
@@ -2553,7 +2553,7 @@
       "away": "Indianapolis Colts",
       "away_fair_probability": 0.516618,
       "away_ml": -116,
-      "captured_at": "2026-12-18T08:45:04.045506+00:00",
+      "captured_at": "2026-12-18T15:22:47.882182+00:00",
       "date": "2026-12-20",
       "event_id": "401873131",
       "favorite_probability": 0.516618,
@@ -2562,14 +2562,14 @@
       "home_ml": -101,
       "kickoff_utc": "2026-12-20T18:00:00+00:00",
       "line_status": "latest_verified_pregame",
-      "odds_timestamp": "2026-12-18T08:45:04.045506+00:00",
+      "odds_timestamp": "2026-12-18T15:22:47.882182+00:00",
       "pregame_favorite": "Indianapolis Colts",
       "snapshots": {
         "latest_pregame": {
           "away_ml": -116,
-          "captured_at": "2026-12-18T08:45:04.045506+00:00",
+          "captured_at": "2026-12-18T15:22:47.882182+00:00",
           "home_ml": -101,
-          "minutes_before_kickoff": 3434.93,
+          "minutes_before_kickoff": 3037.2,
           "source": "ESPN Core DraftKings current",
           "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873131/competitions/401873131/odds?lang=en&region=us&limit=100"
         }
@@ -2579,25 +2579,25 @@
     },
     "401873132": {
       "away": "Jacksonville Jaguars",
-      "away_fair_probability": 0.398823,
-      "away_ml": 141,
-      "captured_at": "2026-12-18T08:45:04.337234+00:00",
+      "away_fair_probability": 0.390291,
+      "away_ml": 146,
+      "captured_at": "2026-12-18T15:22:48.137814+00:00",
       "date": "2026-12-20",
       "event_id": "401873132",
-      "favorite_probability": 0.601177,
+      "favorite_probability": 0.609709,
       "home": "Houston Texans",
-      "home_fair_probability": 0.601177,
-      "home_ml": -167,
+      "home_fair_probability": 0.609709,
+      "home_ml": -174,
       "kickoff_utc": "2026-12-20T18:00:00+00:00",
       "line_status": "latest_verified_pregame",
-      "odds_timestamp": "2026-12-18T08:45:04.337234+00:00",
+      "odds_timestamp": "2026-12-18T15:22:48.137814+00:00",
       "pregame_favorite": "Houston Texans",
       "snapshots": {
         "latest_pregame": {
-          "away_ml": 141,
-          "captured_at": "2026-12-18T08:45:04.337234+00:00",
-          "home_ml": -167,
-          "minutes_before_kickoff": 3434.93,
+          "away_ml": 146,
+          "captured_at": "2026-12-18T15:22:48.137814+00:00",
+          "home_ml": -174,
+          "minutes_before_kickoff": 3037.2,
           "source": "ESPN Core DraftKings current",
           "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873132/competitions/401873132/odds?lang=en&region=us&limit=100"
         }
@@ -2609,7 +2609,7 @@
       "away": "Miami Dolphins",
       "away_fair_probability": 0.137255,
       "away_ml": 600,
-      "captured_at": "2026-12-18T08:45:03.998179+00:00",
+      "captured_at": "2026-12-18T15:22:47.795802+00:00",
       "date": "2026-12-20",
       "event_id": "401873133",
       "favorite_probability": 0.862745,
@@ -2618,14 +2618,14 @@
       "home_ml": -880,
       "kickoff_utc": "2026-12-20T18:00:00+00:00",
       "line_status": "latest_verified_pregame",
-      "odds_timestamp": "2026-12-18T08:45:03.998179+00:00",
+      "odds_timestamp": "2026-12-18T15:22:47.795802+00:00",
       "pregame_favorite": "Green Bay Packers",
       "snapshots": {
         "latest_pregame": {
           "away_ml": 600,
-          "captured_at": "2026-12-18T08:45:03.998179+00:00",
+          "captured_at": "2026-12-18T15:22:47.795802+00:00",
           "home_ml": -880,
-          "minutes_before_kickoff": 3434.93,
+          "minutes_before_kickoff": 3037.2,
           "source": "ESPN Core DraftKings current",
           "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873133/competitions/401873133/odds?lang=en&region=us&limit=100"
         }
@@ -2635,25 +2635,25 @@
     },
     "401873134": {
       "away": "New Orleans Saints",
-      "away_fair_probability": 0.263352,
-      "away_ml": 265,
-      "captured_at": "2026-12-18T08:45:04.211622+00:00",
+      "away_fair_probability": 0.277832,
+      "away_ml": 246,
+      "captured_at": "2026-12-18T15:22:48.032026+00:00",
       "date": "2026-12-20",
       "event_id": "401873134",
-      "favorite_probability": 0.736648,
+      "favorite_probability": 0.722168,
       "home": "Tampa Bay Buccaneers",
-      "home_fair_probability": 0.736648,
-      "home_ml": -328,
+      "home_fair_probability": 0.722168,
+      "home_ml": -302,
       "kickoff_utc": "2026-12-20T18:00:00+00:00",
       "line_status": "latest_verified_pregame",
-      "odds_timestamp": "2026-12-18T08:45:04.211622+00:00",
+      "odds_timestamp": "2026-12-18T15:22:48.032026+00:00",
       "pregame_favorite": "Tampa Bay Buccaneers",
       "snapshots": {
         "latest_pregame": {
-          "away_ml": 265,
-          "captured_at": "2026-12-18T08:45:04.211622+00:00",
-          "home_ml": -328,
-          "minutes_before_kickoff": 3434.93,
+          "away_ml": 246,
+          "captured_at": "2026-12-18T15:22:48.032026+00:00",
+          "home_ml": -302,
+          "minutes_before_kickoff": 3037.2,
           "source": "ESPN Core DraftKings current",
           "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873134/competitions/401873134/odds?lang=en&region=us&limit=100"
         }
@@ -2665,7 +2665,7 @@
       "away": "New York Jets",
       "away_fair_probability": 0.672144,
       "away_ml": -233,
-      "captured_at": "2026-12-18T08:45:04.376917+00:00",
+      "captured_at": "2026-12-18T15:22:48.166741+00:00",
       "date": "2026-12-20",
       "event_id": "401873135",
       "favorite_probability": 0.672144,
@@ -2674,14 +2674,14 @@
       "home_ml": 193,
       "kickoff_utc": "2026-12-20T21:05:00+00:00",
       "line_status": "latest_verified_pregame",
-      "odds_timestamp": "2026-12-18T08:45:04.376917+00:00",
+      "odds_timestamp": "2026-12-18T15:22:48.166741+00:00",
       "pregame_favorite": "New York Jets",
       "snapshots": {
         "latest_pregame": {
           "away_ml": -233,
-          "captured_at": "2026-12-18T08:45:04.376917+00:00",
+          "captured_at": "2026-12-18T15:22:48.166741+00:00",
           "home_ml": 193,
-          "minutes_before_kickoff": 3619.93,
+          "minutes_before_kickoff": 3222.2,
           "source": "ESPN Core DraftKings current",
           "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873135/competitions/401873135/odds?lang=en&region=us&limit=100"
         }
@@ -2691,25 +2691,25 @@
     },
     "401873136": {
       "away": "Dallas Cowboys",
-      "away_fair_probability": 0.348124,
-      "away_ml": 176,
-      "captured_at": "2026-12-18T08:45:04.466097+00:00",
+      "away_fair_probability": 0.34696,
+      "away_ml": 177,
+      "captured_at": "2026-12-18T15:22:48.236352+00:00",
       "date": "2026-12-20",
       "event_id": "401873136",
-      "favorite_probability": 0.651876,
+      "favorite_probability": 0.65304,
       "home": "Los Angeles Rams",
-      "home_fair_probability": 0.651876,
-      "home_ml": -211,
+      "home_fair_probability": 0.65304,
+      "home_ml": -212,
       "kickoff_utc": "2026-12-20T21:25:00+00:00",
       "line_status": "latest_verified_pregame",
-      "odds_timestamp": "2026-12-18T08:45:04.466097+00:00",
+      "odds_timestamp": "2026-12-18T15:22:48.236352+00:00",
       "pregame_favorite": "Los Angeles Rams",
       "snapshots": {
         "latest_pregame": {
-          "away_ml": 176,
-          "captured_at": "2026-12-18T08:45:04.466097+00:00",
-          "home_ml": -211,
-          "minutes_before_kickoff": 3639.93,
+          "away_ml": 177,
+          "captured_at": "2026-12-18T15:22:48.236352+00:00",
+          "home_ml": -212,
+          "minutes_before_kickoff": 3242.2,
           "source": "ESPN Core DraftKings current",
           "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873136/competitions/401873136/odds?lang=en&region=us&limit=100"
         }
@@ -2719,25 +2719,25 @@
     },
     "401873137": {
       "away": "Denver Broncos",
-      "away_fair_probability": 0.723813,
-      "away_ml": -305,
-      "captured_at": "2026-12-18T08:45:04.434882+00:00",
+      "away_fair_probability": 0.723075,
+      "away_ml": -304,
+      "captured_at": "2026-12-18T15:22:48.205284+00:00",
       "date": "2026-12-20",
       "event_id": "401873137",
-      "favorite_probability": 0.723813,
+      "favorite_probability": 0.723075,
       "home": "Las Vegas Raiders",
-      "home_fair_probability": 0.276187,
-      "home_ml": 248,
+      "home_fair_probability": 0.276925,
+      "home_ml": 247,
       "kickoff_utc": "2026-12-20T21:25:00+00:00",
       "line_status": "latest_verified_pregame",
-      "odds_timestamp": "2026-12-18T08:45:04.434882+00:00",
+      "odds_timestamp": "2026-12-18T15:22:48.205284+00:00",
       "pregame_favorite": "Denver Broncos",
       "snapshots": {
         "latest_pregame": {
-          "away_ml": -305,
-          "captured_at": "2026-12-18T08:45:04.434882+00:00",
-          "home_ml": 248,
-          "minutes_before_kickoff": 3639.93,
+          "away_ml": -304,
+          "captured_at": "2026-12-18T15:22:48.205284+00:00",
+          "home_ml": 247,
+          "minutes_before_kickoff": 3242.2,
           "source": "ESPN Core DraftKings current",
           "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873137/competitions/401873137/odds?lang=en&region=us&limit=100"
         }
@@ -2749,7 +2749,7 @@
       "away": "Detroit Lions",
       "away_fair_probability": 0.354424,
       "away_ml": 171,
-      "captured_at": "2026-12-18T08:45:04.505704+00:00",
+      "captured_at": "2026-12-18T15:22:48.301777+00:00",
       "date": "2026-12-20",
       "event_id": "401873138",
       "favorite_probability": 0.645576,
@@ -2758,14 +2758,14 @@
       "home_ml": -205,
       "kickoff_utc": "2026-12-21T01:20:00+00:00",
       "line_status": "latest_verified_pregame",
-      "odds_timestamp": "2026-12-18T08:45:04.505704+00:00",
+      "odds_timestamp": "2026-12-18T15:22:48.301777+00:00",
       "pregame_favorite": "Minnesota Vikings",
       "snapshots": {
         "latest_pregame": {
           "away_ml": 171,
-          "captured_at": "2026-12-18T08:45:04.505704+00:00",
+          "captured_at": "2026-12-18T15:22:48.301777+00:00",
           "home_ml": -205,
-          "minutes_before_kickoff": 3874.92,
+          "minutes_before_kickoff": 3477.19,
           "source": "ESPN Core DraftKings current",
           "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873138/competitions/401873138/odds?lang=en&region=us&limit=100"
         }
@@ -2775,25 +2775,25 @@
     },
     "401873139": {
       "away": "New England Patriots",
-      "away_fair_probability": 0.176427,
+      "away_fair_probability": 0.176392,
       "away_ml": 445,
-      "captured_at": "2026-12-18T08:45:04.567746+00:00",
+      "captured_at": "2026-12-18T15:22:48.336770+00:00",
       "date": "2026-12-21",
       "event_id": "401873139",
-      "favorite_probability": 0.823573,
+      "favorite_probability": 0.823608,
       "home": "Kansas City Chiefs",
-      "home_fair_probability": 0.823573,
-      "home_ml": -597,
+      "home_fair_probability": 0.823608,
+      "home_ml": -598,
       "kickoff_utc": "2026-12-22T01:15:00+00:00",
       "line_status": "latest_verified_pregame",
-      "odds_timestamp": "2026-12-18T08:45:04.567746+00:00",
+      "odds_timestamp": "2026-12-18T15:22:48.336770+00:00",
       "pregame_favorite": "Kansas City Chiefs",
       "snapshots": {
         "latest_pregame": {
           "away_ml": 445,
-          "captured_at": "2026-12-18T08:45:04.567746+00:00",
-          "home_ml": -597,
-          "minutes_before_kickoff": 5309.92,
+          "captured_at": "2026-12-18T15:22:48.336770+00:00",
+          "home_ml": -598,
+          "minutes_before_kickoff": 4912.19,
           "source": "ESPN Core DraftKings current",
           "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873139/competitions/401873139/odds?lang=en&region=us&limit=100"
         }
@@ -2805,7 +2805,7 @@
       "away": "Houston Texans",
       "away_fair_probability": 0.725437,
       "away_ml": -308,
-      "captured_at": "2026-12-18T08:45:04.620197+00:00",
+      "captured_at": "2026-12-18T15:22:48.385542+00:00",
       "date": "2026-12-24",
       "event_id": "401873140",
       "favorite_probability": 0.725437,
@@ -2814,14 +2814,14 @@
       "home_ml": 250,
       "kickoff_utc": "2026-12-25T01:15:00+00:00",
       "line_status": "latest_verified_pregame",
-      "odds_timestamp": "2026-12-18T08:45:04.620197+00:00",
+      "odds_timestamp": "2026-12-18T15:22:48.385542+00:00",
       "pregame_favorite": "Houston Texans",
       "snapshots": {
         "latest_pregame": {
           "away_ml": -308,
-          "captured_at": "2026-12-18T08:45:04.620197+00:00",
+          "captured_at": "2026-12-18T15:22:48.385542+00:00",
           "home_ml": 250,
-          "minutes_before_kickoff": 9629.92,
+          "minutes_before_kickoff": 9232.19,
           "source": "ESPN Core DraftKings current",
           "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873140/competitions/401873140/odds?lang=en&region=us&limit=100"
         }
@@ -2833,7 +2833,7 @@
       "away": "Green Bay Packers",
       "away_fair_probability": 0.326823,
       "away_ml": 194,
-      "captured_at": "2026-12-18T08:45:04.686671+00:00",
+      "captured_at": "2026-12-18T15:22:48.458716+00:00",
       "date": "2026-12-25",
       "event_id": "401873141",
       "favorite_probability": 0.673177,
@@ -2842,14 +2842,14 @@
       "home_ml": -234,
       "kickoff_utc": "2026-12-25T18:00:00+00:00",
       "line_status": "latest_verified_pregame",
-      "odds_timestamp": "2026-12-18T08:45:04.686671+00:00",
+      "odds_timestamp": "2026-12-18T15:22:48.458716+00:00",
       "pregame_favorite": "Chicago Bears",
       "snapshots": {
         "latest_pregame": {
           "away_ml": 194,
-          "captured_at": "2026-12-18T08:45:04.686671+00:00",
+          "captured_at": "2026-12-18T15:22:48.458716+00:00",
           "home_ml": -234,
-          "minutes_before_kickoff": 10634.92,
+          "minutes_before_kickoff": 10237.19,
           "source": "ESPN Core DraftKings current",
           "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873141/competitions/401873141/odds?lang=en&region=us&limit=100"
         }
@@ -2861,7 +2861,7 @@
       "away": "Buffalo Bills",
       "away_fair_probability": 0.584047,
       "away_ml": -155,
-      "captured_at": "2026-12-18T08:45:04.747666+00:00",
+      "captured_at": "2026-12-18T15:22:48.569447+00:00",
       "date": "2026-12-25",
       "event_id": "401873142",
       "favorite_probability": 0.584047,
@@ -2870,14 +2870,14 @@
       "home_ml": 131,
       "kickoff_utc": "2026-12-25T21:30:00+00:00",
       "line_status": "latest_verified_pregame",
-      "odds_timestamp": "2026-12-18T08:45:04.747666+00:00",
+      "odds_timestamp": "2026-12-18T15:22:48.569447+00:00",
       "pregame_favorite": "Buffalo Bills",
       "snapshots": {
         "latest_pregame": {
           "away_ml": -155,
-          "captured_at": "2026-12-18T08:45:04.747666+00:00",
+          "captured_at": "2026-12-18T15:22:48.569447+00:00",
           "home_ml": 131,
-          "minutes_before_kickoff": 10844.92,
+          "minutes_before_kickoff": 10447.19,
           "source": "ESPN Core DraftKings current",
           "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873142/competitions/401873142/odds?lang=en&region=us&limit=100"
         }
@@ -2889,7 +2889,7 @@
       "away": "Los Angeles Rams",
       "away_fair_probability": 0.329183,
       "away_ml": 192,
-      "captured_at": "2026-12-18T08:45:04.807973+00:00",
+      "captured_at": "2026-12-18T15:22:48.616062+00:00",
       "date": "2026-12-25",
       "event_id": "401873143",
       "favorite_probability": 0.670817,
@@ -2898,14 +2898,14 @@
       "home_ml": -231,
       "kickoff_utc": "2026-12-26T01:15:00+00:00",
       "line_status": "latest_verified_pregame",
-      "odds_timestamp": "2026-12-18T08:45:04.807973+00:00",
+      "odds_timestamp": "2026-12-18T15:22:48.616062+00:00",
       "pregame_favorite": "Seattle Seahawks",
       "snapshots": {
         "latest_pregame": {
           "away_ml": 192,
-          "captured_at": "2026-12-18T08:45:04.807973+00:00",
+          "captured_at": "2026-12-18T15:22:48.616062+00:00",
           "home_ml": -231,
-          "minutes_before_kickoff": 11069.92,
+          "minutes_before_kickoff": 10672.19,
           "source": "ESPN Core DraftKings current",
           "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873143/competitions/401873143/odds?lang=en&region=us&limit=100"
         }
@@ -2914,5 +2914,5 @@
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873143/competitions/401873143/odds?lang=en&region=us&limit=100"
     }
   },
-  "updated_at": "2026-12-18T08:45:02.933249+00:00"
+  "updated_at": "2026-12-18T15:22:46.770803+00:00"
 }
