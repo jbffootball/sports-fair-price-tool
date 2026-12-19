@@ -2383,25 +2383,25 @@
     },
     "401873125": {
       "away": "Seattle Seahawks",
-      "away_fair_probability": 0.851907,
-      "away_ml": -780,
-      "captured_at": "2026-12-19T17:54:33.406918+00:00",
+      "away_fair_probability": 0.840447,
+      "away_ml": -700,
+      "captured_at": "2026-12-19T20:41:42.491217+00:00",
       "date": "2026-12-19",
       "event_id": "401873125",
-      "favorite_probability": 0.851907,
+      "favorite_probability": 0.840447,
       "home": "Philadelphia Eagles",
-      "home_fair_probability": 0.148093,
-      "home_ml": 549,
+      "home_fair_probability": 0.159553,
+      "home_ml": 502,
       "kickoff_utc": "2026-12-19T22:00:00+00:00",
       "line_status": "latest_verified_pregame",
-      "odds_timestamp": "2026-12-19T17:54:33.406918+00:00",
+      "odds_timestamp": "2026-12-19T20:41:42.491217+00:00",
       "pregame_favorite": "Seattle Seahawks",
       "snapshots": {
         "latest_pregame": {
-          "away_ml": -780,
-          "captured_at": "2026-12-19T17:54:33.406918+00:00",
-          "home_ml": 549,
-          "minutes_before_kickoff": 245.44,
+          "away_ml": -700,
+          "captured_at": "2026-12-19T20:41:42.491217+00:00",
+          "home_ml": 502,
+          "minutes_before_kickoff": 78.29,
           "source": "ESPN Core DraftKings current",
           "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873125/competitions/401873125/odds?lang=en&region=us&limit=100"
         }
@@ -2970,5 +2970,5 @@
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873147/competitions/401873147/odds?lang=en&region=us&limit=100"
     }
   },
-  "updated_at": "2026-12-19T17:54:32.333193+00:00"
+  "updated_at": "2026-12-19T20:41:41.543196+00:00"
 }
