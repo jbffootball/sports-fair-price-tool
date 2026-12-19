@@ -2411,25 +2411,25 @@
     },
     "401873126": {
       "away": "Chicago Bears",
-      "away_fair_probability": 0.390291,
-      "away_ml": 146,
-      "captured_at": "2026-12-19T17:54:33.531545+00:00",
+      "away_fair_probability": 0.385939,
+      "away_ml": 149,
+      "captured_at": "2026-12-19T23:31:02.696162+00:00",
       "date": "2026-12-19",
       "event_id": "401873126",
-      "favorite_probability": 0.609709,
+      "favorite_probability": 0.614061,
       "home": "Buffalo Bills",
-      "home_fair_probability": 0.609709,
-      "home_ml": -174,
+      "home_fair_probability": 0.614061,
+      "home_ml": -177,
       "kickoff_utc": "2026-12-20T01:20:00+00:00",
       "line_status": "latest_verified_pregame",
-      "odds_timestamp": "2026-12-19T17:54:33.531545+00:00",
+      "odds_timestamp": "2026-12-19T23:31:02.696162+00:00",
       "pregame_favorite": "Buffalo Bills",
       "snapshots": {
         "latest_pregame": {
-          "away_ml": 146,
-          "captured_at": "2026-12-19T17:54:33.531545+00:00",
-          "home_ml": -174,
-          "minutes_before_kickoff": 445.44,
+          "away_ml": 149,
+          "captured_at": "2026-12-19T23:31:02.696162+00:00",
+          "home_ml": -177,
+          "minutes_before_kickoff": 108.96,
           "source": "ESPN Core DraftKings current",
           "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873126/competitions/401873126/odds?lang=en&region=us&limit=100"
         }
@@ -2970,5 +2970,5 @@
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873147/competitions/401873147/odds?lang=en&region=us&limit=100"
     }
   },
-  "updated_at": "2026-12-19T20:41:41.543196+00:00"
+  "updated_at": "2026-12-19T23:31:02.112896+00:00"
 }
