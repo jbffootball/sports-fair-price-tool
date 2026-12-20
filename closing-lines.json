@@ -2747,58 +2747,58 @@
     },
     "401873138": {
       "away": "Detroit Lions",
-      "away_fair_probability": 0.365167,
-      "away_ml": 163,
-      "captured_at": "2026-12-20T14:44:26.935376+00:00",
+      "away_fair_probability": 0.384033,
+      "away_ml": 150,
+      "captured_at": "2026-12-20T21:43:26.758063+00:00",
       "date": "2026-12-20",
       "event_id": "401873138",
-      "favorite_probability": 0.634833,
+      "favorite_probability": 0.615967,
       "home": "Minnesota Vikings",
-      "home_fair_probability": 0.634833,
-      "home_ml": -195,
+      "home_fair_probability": 0.615967,
+      "home_ml": -179,
       "kickoff_utc": "2026-12-21T01:20:00+00:00",
       "line_status": "latest_verified_pregame",
-      "odds_timestamp": "2026-12-20T14:44:26.935376+00:00",
+      "odds_timestamp": "2026-12-20T21:43:26.758063+00:00",
       "pregame_favorite": "Minnesota Vikings",
       "snapshots": {
         "latest_pregame": {
-          "away_ml": 163,
-          "captured_at": "2026-12-20T14:44:26.935376+00:00",
-          "home_ml": -195,
-          "minutes_before_kickoff": 635.55,
-          "source": "ESPN Core DraftKings current",
+          "away_ml": 150,
+          "captured_at": "2026-12-20T21:43:26.758063+00:00",
+          "home_ml": -179,
+          "minutes_before_kickoff": 216.55,
+          "source": "ESPN Core Draft Kings current",
           "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873138/competitions/401873138/odds?lang=en&region=us&limit=100"
         }
       },
-      "source": "ESPN Core DraftKings current pregame snapshot (not confirmed close)",
+      "source": "ESPN Core Draft Kings current pregame snapshot (not confirmed close)",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873138/competitions/401873138/odds?lang=en&region=us&limit=100"
     },
     "401873139": {
       "away": "New England Patriots",
-      "away_fair_probability": 0.176056,
-      "away_ml": 446,
-      "captured_at": "2026-12-20T14:44:27.115618+00:00",
+      "away_fair_probability": 0.177748,
+      "away_ml": 441,
+      "captured_at": "2026-12-20T21:43:26.989028+00:00",
       "date": "2026-12-21",
       "event_id": "401873139",
-      "favorite_probability": 0.823944,
+      "favorite_probability": 0.822252,
       "home": "Kansas City Chiefs",
-      "home_fair_probability": 0.823944,
-      "home_ml": -600,
+      "home_fair_probability": 0.822252,
+      "home_ml": -590,
       "kickoff_utc": "2026-12-22T01:15:00+00:00",
       "line_status": "latest_verified_pregame",
-      "odds_timestamp": "2026-12-20T14:44:27.115618+00:00",
+      "odds_timestamp": "2026-12-20T21:43:26.989028+00:00",
       "pregame_favorite": "Kansas City Chiefs",
       "snapshots": {
         "latest_pregame": {
-          "away_ml": 446,
-          "captured_at": "2026-12-20T14:44:27.115618+00:00",
-          "home_ml": -600,
-          "minutes_before_kickoff": 2070.55,
-          "source": "ESPN Core DraftKings current",
+          "away_ml": 441,
+          "captured_at": "2026-12-20T21:43:26.989028+00:00",
+          "home_ml": -590,
+          "minutes_before_kickoff": 1651.55,
+          "source": "ESPN Core Draft Kings current",
           "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873139/competitions/401873139/odds?lang=en&region=us&limit=100"
         }
       },
-      "source": "ESPN Core DraftKings current pregame snapshot (not confirmed close)",
+      "source": "ESPN Core Draft Kings current pregame snapshot (not confirmed close)",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873139/competitions/401873139/odds?lang=en&region=us&limit=100"
     },
     "401873140": {
@@ -3222,5 +3222,5 @@
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873154/competitions/401873154/odds?lang=en&region=us&limit=100"
     }
   },
-  "updated_at": "2026-12-20T14:44:22.804422+00:00"
+  "updated_at": "2026-12-20T21:43:24.933115+00:00"
 }
