@@ -2747,26 +2747,26 @@
     },
     "401873138": {
       "away": "Detroit Lions",
-      "away_fair_probability": 0.36906,
-      "away_ml": 160,
-      "captured_at": "2026-12-21T00:46:06.982104+00:00",
+      "away_fair_probability": 0.372125,
+      "away_ml": 158,
+      "captured_at": "2026-12-21T01:13:08.793462+00:00",
       "date": "2026-12-20",
       "event_id": "401873138",
-      "favorite_probability": 0.63094,
+      "favorite_probability": 0.627875,
       "home": "Minnesota Vikings",
-      "home_fair_probability": 0.63094,
-      "home_ml": -192,
+      "home_fair_probability": 0.627875,
+      "home_ml": -189,
       "kickoff_utc": "2026-12-21T01:20:00+00:00",
       "line_status": "latest_verified_pregame",
-      "odds_timestamp": "2026-12-21T00:46:06.982104+00:00",
+      "odds_timestamp": "2026-12-21T01:13:08.793462+00:00",
       "pregame_favorite": "Minnesota Vikings",
       "snapshots": {
         "latest_pregame": {
-          "away_ml": 160,
-          "captured_at": "2026-12-21T00:46:06.982104+00:00",
-          "home_ml": -192,
-          "minutes_before_kickoff": 33.88,
-          "source": "ESPN Core Draft Kings current",
+          "away_ml": 158,
+          "captured_at": "2026-12-21T01:13:08.793462+00:00",
+          "home_ml": -189,
+          "minutes_before_kickoff": 6.85,
+          "source": "ESPN Core DraftKings current",
           "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873138/competitions/401873138/odds?lang=en&region=us&limit=100"
         },
         "t30": {
@@ -2778,7 +2778,7 @@
           "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873138/competitions/401873138/odds?lang=en&region=us&limit=100"
         }
       },
-      "source": "ESPN Core Draft Kings current pregame snapshot (not confirmed close)",
+      "source": "ESPN Core DraftKings current pregame snapshot (not confirmed close)",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873138/competitions/401873138/odds?lang=en&region=us&limit=100"
     },
     "401873139": {
@@ -3230,5 +3230,5 @@
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873154/competitions/401873154/odds?lang=en&region=us&limit=100"
     }
   },
-  "updated_at": "2026-12-21T00:46:06.202795+00:00"
+  "updated_at": "2026-12-21T01:13:07.904970+00:00"
 }
