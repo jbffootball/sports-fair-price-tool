@@ -2783,25 +2783,25 @@
     },
     "401873139": {
       "away": "New England Patriots",
-      "away_fair_probability": 0.173035,
-      "away_ml": 455,
-      "captured_at": "2026-12-21T04:58:01.794690+00:00",
+      "away_fair_probability": 0.174924,
+      "away_ml": 449,
+      "captured_at": "2026-12-21T12:51:04.225258+00:00",
       "date": "2026-12-21",
       "event_id": "401873139",
-      "favorite_probability": 0.826965,
+      "favorite_probability": 0.825076,
       "home": "Kansas City Chiefs",
-      "home_fair_probability": 0.826965,
-      "home_ml": -620,
+      "home_fair_probability": 0.825076,
+      "home_ml": -610,
       "kickoff_utc": "2026-12-22T01:15:00+00:00",
       "line_status": "latest_verified_pregame",
-      "odds_timestamp": "2026-12-21T04:58:01.794690+00:00",
+      "odds_timestamp": "2026-12-21T12:51:04.225258+00:00",
       "pregame_favorite": "Kansas City Chiefs",
       "snapshots": {
         "latest_pregame": {
-          "away_ml": 455,
-          "captured_at": "2026-12-21T04:58:01.794690+00:00",
-          "home_ml": -620,
-          "minutes_before_kickoff": 1216.97,
+          "away_ml": 449,
+          "captured_at": "2026-12-21T12:51:04.225258+00:00",
+          "home_ml": -610,
+          "minutes_before_kickoff": 743.93,
           "source": "ESPN Core DraftKings current",
           "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873139/competitions/401873139/odds?lang=en&region=us&limit=100"
         }
@@ -3258,5 +3258,5 @@
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873155/competitions/401873155/odds?lang=en&region=us&limit=100"
     }
   },
-  "updated_at": "2026-12-21T07:15:29.341947+00:00"
+  "updated_at": "2026-12-21T12:51:03.236171+00:00"
 }
