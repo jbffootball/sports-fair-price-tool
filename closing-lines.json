@@ -2867,30 +2867,30 @@
     },
     "401873142": {
       "away": "Buffalo Bills",
-      "away_fair_probability": 0.618787,
-      "away_ml": -181,
-      "captured_at": "2026-12-25T15:20:46.839628+00:00",
+      "away_fair_probability": 0.601712,
+      "away_ml": -168,
+      "captured_at": "2026-12-25T20:43:25.869297+00:00",
       "date": "2026-12-25",
       "event_id": "401873142",
-      "favorite_probability": 0.618787,
+      "favorite_probability": 0.601712,
       "home": "Denver Broncos",
-      "home_fair_probability": 0.381213,
-      "home_ml": 152,
+      "home_fair_probability": 0.398288,
+      "home_ml": 141,
       "kickoff_utc": "2026-12-25T21:30:00+00:00",
       "line_status": "latest_verified_pregame",
-      "odds_timestamp": "2026-12-25T15:20:46.839628+00:00",
+      "odds_timestamp": "2026-12-25T20:43:25.869297+00:00",
       "pregame_favorite": "Buffalo Bills",
       "snapshots": {
         "latest_pregame": {
-          "away_ml": -181,
-          "captured_at": "2026-12-25T15:20:46.839628+00:00",
-          "home_ml": 152,
-          "minutes_before_kickoff": 369.22,
-          "source": "ESPN Core DraftKings current",
+          "away_ml": -168,
+          "captured_at": "2026-12-25T20:43:25.869297+00:00",
+          "home_ml": 141,
+          "minutes_before_kickoff": 46.57,
+          "source": "ESPN Core Draft Kings current",
           "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873142/competitions/401873142/odds?lang=en&region=us&limit=100"
         }
       },
-      "source": "ESPN Core DraftKings current pregame snapshot (not confirmed close)",
+      "source": "ESPN Core Draft Kings current pregame snapshot (not confirmed close)",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873142/competitions/401873142/odds?lang=en&region=us&limit=100"
     },
     "401873143": {
@@ -3286,5 +3286,5 @@
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873156/competitions/401873156/odds?lang=en&region=us&limit=100"
     }
   },
-  "updated_at": "2026-12-25T15:20:45.898826+00:00"
+  "updated_at": "2026-12-25T20:43:25.151520+00:00"
 }
