@@ -3155,30 +3155,30 @@
     },
     "401873152": {
       "away": "Tennessee Titans",
-      "away_fair_probability": 0.417626,
-      "away_ml": 130,
-      "captured_at": "2026-12-27T14:47:15.435638+00:00",
+      "away_fair_probability": 0.412048,
+      "away_ml": 133,
+      "captured_at": "2026-12-27T19:17:59.333194+00:00",
       "date": "2026-12-27",
       "event_id": "401873152",
-      "favorite_probability": 0.582374,
+      "favorite_probability": 0.587952,
       "home": "Las Vegas Raiders",
-      "home_fair_probability": 0.582374,
-      "home_ml": -154,
+      "home_fair_probability": 0.587952,
+      "home_ml": -158,
       "kickoff_utc": "2026-12-27T21:05:00+00:00",
       "line_status": "latest_verified_pregame",
-      "odds_timestamp": "2026-12-27T14:47:15.435638+00:00",
+      "odds_timestamp": "2026-12-27T19:17:59.333194+00:00",
       "pregame_favorite": "Las Vegas Raiders",
       "snapshots": {
         "latest_pregame": {
-          "away_ml": 130,
-          "captured_at": "2026-12-27T14:47:15.435638+00:00",
-          "home_ml": -154,
-          "minutes_before_kickoff": 377.74,
-          "source": "ESPN Core DraftKings current",
+          "away_ml": 133,
+          "captured_at": "2026-12-27T19:17:59.333194+00:00",
+          "home_ml": -158,
+          "minutes_before_kickoff": 107.01,
+          "source": "ESPN Core Draft Kings current",
           "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873152/competitions/401873152/odds?lang=en&region=us&limit=100"
         }
       },
-      "source": "ESPN Core DraftKings current pregame snapshot (not confirmed close)",
+      "source": "ESPN Core Draft Kings current pregame snapshot (not confirmed close)",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873152/competitions/401873152/odds?lang=en&region=us&limit=100"
     },
     "401873153": {
@@ -3686,5 +3686,5 @@
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873170/competitions/401873170/odds?lang=en&region=us&limit=100"
     }
   },
-  "updated_at": "2026-12-27T14:47:13.810584+00:00"
+  "updated_at": "2026-12-27T19:17:58.381028+00:00"
 }
