@@ -2816,6 +2816,70 @@
       "source": "ESPN Core Draft Kings current moneyline",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/college-football/events/401874298/competitions/401874298/odds?lang=en&region=us&limit=100"
     },
+    "401874299": {
+      "away": "Miami Hurricanes",
+      "away_fair_probability": 0.50433,
+      "away_ml": -112,
+      "captured_at": "2027-01-01T04:57:56.145809+00:00",
+      "date": "2026-12-30",
+      "event_id": "401874299",
+      "favorite_probability": 0.50433,
+      "home": "Utah Utes",
+      "home_fair_probability": 0.49567,
+      "home_ml": -108,
+      "odds_timestamp": null,
+      "pregame_favorite": "Miami Hurricanes",
+      "source": "ESPN Core Draft Kings close moneyline",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/college-football/events/401874299/competitions/401874299/odds?lang=en&region=us&limit=100"
+    },
+    "401874320": {
+      "away": "Iowa Hawkeyes",
+      "away_fair_probability": 0.234098,
+      "away_ml": 310,
+      "captured_at": "2027-01-01T04:57:56.355401+00:00",
+      "date": "2027-01-01",
+      "event_id": "401874320",
+      "favorite_probability": 0.765902,
+      "home": "Notre Dame Fighting Irish",
+      "home_fair_probability": 0.765902,
+      "home_ml": -395,
+      "odds_timestamp": "2027-01-01T04:57:56.355401+00:00",
+      "pregame_favorite": "Notre Dame Fighting Irish",
+      "source": "ESPN Core Draft Kings current moneyline",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/college-football/events/401874320/competitions/401874320/odds?lang=en&region=us&limit=100"
+    },
+    "401874321": {
+      "away": "Texas Longhorns",
+      "away_fair_probability": 0.609236,
+      "away_ml": -175,
+      "captured_at": "2027-01-01T04:57:56.573551+00:00",
+      "date": "2027-01-01",
+      "event_id": "401874321",
+      "favorite_probability": 0.609236,
+      "home": "Wake Forest Demon Deacons",
+      "home_fair_probability": 0.390764,
+      "home_ml": 145,
+      "odds_timestamp": "2027-01-01T04:57:56.573551+00:00",
+      "pregame_favorite": "Texas Longhorns",
+      "source": "ESPN Core Draft Kings current moneyline",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/college-football/events/401874321/competitions/401874321/odds?lang=en&region=us&limit=100"
+    },
+    "401874342": {
+      "away": "BYU Cougars",
+      "away_fair_probability": 0.136986,
+      "away_ml": 600,
+      "captured_at": "2027-01-01T04:57:56.462621+00:00",
+      "date": "2027-01-01",
+      "event_id": "401874342",
+      "favorite_probability": 0.863014,
+      "home": "Georgia Bulldogs",
+      "home_fair_probability": 0.863014,
+      "home_ml": -900,
+      "odds_timestamp": "2027-01-01T04:57:56.462621+00:00",
+      "pregame_favorite": "Georgia Bulldogs",
+      "source": "ESPN Core Draft Kings current moneyline",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/college-football/events/401874342/competitions/401874342/odds?lang=en&region=us&limit=100"
+    },
     "401874396": {
       "away": "SMU Mustangs",
       "away_fair_probability": 0.355271,
@@ -2977,5 +3041,5 @@
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/college-football/events/401915453/competitions/401915453/odds?lang=en&region=us&limit=100"
     }
   },
-  "updated_at": "2026-12-13T09:48:42.237285+00:00"
+  "updated_at": "2027-01-01T04:57:56.573594+00:00"
 }
